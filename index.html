@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>突击先锋</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="menuScreen">
+            <h1>突击先锋</h1>
+            <h2>选择关卡</h2>
+            <div class="levelButtons">
+                <button class="levelBtn" data-level="1">破败城市</button>
+                <button class="levelBtn" data-level="2">埃及沙漠</button>
+                <button class="levelBtn" data-level="3">热带雨林</button>
+                <button class="levelBtn" data-level="4">武器仓库</button>
+            </div>
+            <p class="controls">WASD/方向键移动 | 点击射击按钮开火 (自动瞄准最近敌人)</p>
+        </div>
+        
+        <canvas id="gameCanvas"></canvas>
+        
+        <div id="uiOverlay">
+            <div id="playerHealth" class="healthBar">
+                <div class="healthLabel">玩家</div>
+                <div class="healthFill"></div>
+            </div>
+            <div id="allyHealth" class="healthBar">
+                <div class="healthLabel">战友</div>
+                <div class="healthFill"></div>
+            </div>
+            <div id="weaponStatus" class="weaponStatus"></div>
+            <div id="levelInfo"></div>
+        </div>
+        
+        <div id="gameOverScreen" class="hidden">
+            <h2 id="gameOverTitle">游戏结束</h2>
+            <div class="gameOverButtons">
+                <button id="restartBtn">重新开始</button>
+                <button id="menuBtn">返回菜单</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="game.js?v=13"></script>
+</body>
+</html>
